@@ -1009,6 +1009,379 @@
       ],
       "signals": [
         {
+          "id": "crypto-signal-2027-01-01T08:00:47.908Z-ALGOUSDT",
+          "symbol": "ALGOUSDT",
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "score": 78,
+          "grade": "A / AL ADAYI",
+          "status": "ACTIVE",
+          "price": 0.11242,
+          "fibonacci": {
+            "valid": true,
+            "status": "ACTIVE",
+            "pointA": {
+              "type": "LOW",
+              "index": 508,
+              "price": 0.06967,
+              "date": "2026-11-21T23:59:59.000Z"
+            },
+            "pointB": {
+              "type": "HIGH",
+              "index": 523,
+              "price": 0.14027,
+              "date": "2026-12-06T23:59:59.000Z"
+            },
+            "pointC": {
+              "type": "LOW",
+              "index": 531,
+              "price": 0.08967,
+              "date": "2026-12-14T23:59:59.000Z"
+            },
+            "range": 0.07,
+            "retracementRatio": 0.7167,
+            "entryTriggerPrice": 0.09,
+            "entryZoneLow": 0.09,
+            "entryZoneHigh": 0.11,
+            "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+            "descendingResistance": {
+              "valid": true,
+              "available": true,
+              "source": "POST_B_LAST_TWO_LOWER_HIGHS",
+              "reason": null,
+              "anchor1": {
+                "type": "HIGH",
+                "index": 537,
+                "price": 0.11617,
+                "date": "2026-12-20T23:59:59.000Z"
+              },
+              "anchor2": {
+                "type": "HIGH",
+                "index": 541,
+                "price": 0.11443,
+                "date": "2026-12-24T23:59:59.000Z"
+              },
+              "slopePerBar": -0.000435,
+              "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+              "projectedPoint": {
+                "index": 548,
+                "date": "2026-12-31T23:59:59.000Z",
+                "price": 0.1114
+              },
+              "breakoutPrice": 0.1114,
+              "breakoutPriceAtLast": 0.1114,
+              "entryUpperRaw": 0.11472655000000001,
+              "entryUpperPrice": 0.11
+            },
+            "stopLoss": 0.09,
+            "tp1": 0.13,
+            "tp2": 0.15,
+            "tp3": 0.16,
+            "volumeConfirmation": "STRONG",
+            "invalidReason": null,
+            "confirmationPassed": true,
+            "confirmationCandleTime": "2026-12-15T23:59:59.000Z",
+            "confirmationCandleClose": 0.1,
+            "entryPrice": 0.11,
+            "riskRewardTp1": 0.78,
+            "riskRewardTp2": 1.68,
+            "riskRewardTp3": 2.12
+          },
+          "fallbackPlan": null
+        },
+        {
+          "id": "crypto-signal-2027-01-01T08:00:47.908Z-HYPEUSDT",
+          "symbol": "HYPEUSDT",
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "score": 65,
+          "grade": "A / AL ADAYI",
+          "status": "ENTRY_RESISTANCE_UNAVAILABLE",
+          "price": 70.09,
+          "fibonacci": {
+            "valid": true,
+            "status": "ENTRY_RESISTANCE_UNAVAILABLE",
+            "pointA": {
+              "type": "LOW",
+              "index": 275,
+              "price": 34.49,
+              "date": "2026-04-02T23:59:59.000Z"
+            },
+            "pointB": {
+              "type": "HIGH",
+              "index": 350,
+              "price": 76.86,
+              "date": "2026-06-16T23:59:59.000Z"
+            },
+            "pointC": {
+              "type": "LOW",
+              "index": 397,
+              "price": 51.28,
+              "date": "2026-08-02T23:59:59.000Z"
+            },
+            "range": 42.37,
+            "retracementRatio": 0.6037,
+            "entryTriggerPrice": 52.42,
+            "entryZoneLow": 52.42,
+            "entryZoneHigh": null,
+            "entryUpperSource": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
+            "descendingResistance": {
+              "valid": false,
+              "available": false,
+              "source": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
+              "reason": "En güncel günlük tepe çifti alçalan trend oluşturmuyor.",
+              "anchor1": null,
+              "anchor2": null,
+              "slopePerBar": null,
+              "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+              "projectedPoint": null,
+              "breakoutPrice": null,
+              "breakoutPriceAtLast": null,
+              "entryUpperRaw": null,
+              "entryUpperPrice": null
+            },
+            "stopLoss": 50.25,
+            "tp1": 77.46,
+            "tp2": 84.58,
+            "tp3": 93.65,
+            "volumeConfirmation": "STRONG",
+            "invalidReason": "Giriş üst seviyesi oluşturulmadı: En güncel günlük tepe çifti alçalan trend oluşturmuyor."
+          },
+          "fallbackPlan": null
+        },
+        {
+          "id": "crypto-signal-2027-01-01T08:00:47.908Z-NEARUSDT",
+          "symbol": "NEARUSDT",
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "score": 56,
+          "grade": "NÖTR",
+          "status": "ENTRY_TOO_FAR",
+          "price": 2.504,
+          "fibonacci": {
+            "valid": true,
+            "status": "ENTRY_TOO_FAR",
+            "pointA": {
+              "type": "LOW",
+              "index": 271,
+              "price": 1.136,
+              "date": "2026-03-29T23:59:59.000Z"
+            },
+            "pointB": {
+              "type": "HIGH",
+              "index": 337,
+              "price": 3.086,
+              "date": "2026-06-03T23:59:59.000Z"
+            },
+            "pointC": {
+              "type": "LOW",
+              "index": 406,
+              "price": 1.539,
+              "date": "2026-08-11T23:59:59.000Z"
+            },
+            "range": 1.95,
+            "retracementRatio": 0.7933,
+            "entryTriggerPrice": 1.59,
+            "entryZoneLow": 1.59,
+            "entryZoneHigh": 1.86,
+            "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+            "descendingResistance": {
+              "valid": true,
+              "available": true,
+              "source": "POST_B_LAST_TWO_LOWER_HIGHS",
+              "reason": null,
+              "anchor1": {
+                "type": "HIGH",
+                "index": 525,
+                "price": 3.04,
+                "date": "2026-12-08T23:59:59.000Z"
+              },
+              "anchor2": {
+                "type": "HIGH",
+                "index": 536,
+                "price": 2.45,
+                "date": "2026-12-19T23:59:59.000Z"
+              },
+              "slopePerBar": -0.053636,
+              "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+              "projectedPoint": {
+                "index": 548,
+                "date": "2026-12-31T23:59:59.000Z",
+                "price": 1.8064
+              },
+              "breakoutPrice": 1.8064,
+              "breakoutPriceAtLast": 1.8064,
+              "entryUpperRaw": 1.8605545454545458,
+              "entryUpperPrice": 1.86
+            },
+            "stopLoss": 1.51,
+            "tp1": 2.74,
+            "tp2": 3.07,
+            "tp3": 3.49,
+            "volumeConfirmation": "STRONG",
+            "invalidReason": "GİRİŞ İÇİN UZAKLAŞTI – fiyat alçalan tepe trendi kırılım seviyesinin %3 üzerindedir.",
+            "confirmationPassed": true,
+            "confirmationCandleTime": "2026-08-12T23:59:59.000Z",
+            "confirmationCandleClose": 1.62,
+            "entryPrice": 2.5
+          },
+          "fallbackPlan": null
+        },
+        {
+          "id": "crypto-signal-2027-01-01T08:00:47.908Z-UNIUSDT",
+          "symbol": "UNIUSDT",
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "score": 56,
+          "grade": "NÖTR",
+          "status": "ENTRY_TOO_FAR",
+          "price": 4.824,
+          "fibonacci": {
+            "valid": true,
+            "status": "ENTRY_TOO_FAR",
+            "pointA": {
+              "type": "LOW",
+              "index": 340,
+              "price": 2.321,
+              "date": "2026-06-06T23:59:59.000Z"
+            },
+            "pointB": {
+              "type": "HIGH",
+              "index": 395,
+              "price": 4.564,
+              "date": "2026-07-31T23:59:59.000Z"
+            },
+            "pointC": {
+              "type": "LOW",
+              "index": 409,
+              "price": 3.183,
+              "date": "2026-08-14T23:59:59.000Z"
+            },
+            "range": 2.24,
+            "retracementRatio": 0.6157,
+            "entryTriggerPrice": 3.24,
+            "entryZoneLow": 3.24,
+            "entryZoneHigh": 4.49,
+            "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+            "descendingResistance": {
+              "valid": true,
+              "available": true,
+              "source": "POST_B_LAST_TWO_LOWER_HIGHS",
+              "reason": null,
+              "anchor1": {
+                "type": "HIGH",
+                "index": 518,
+                "price": 4.996,
+                "date": "2026-12-01T23:59:59.000Z"
+              },
+              "anchor2": {
+                "type": "HIGH",
+                "index": 537,
+                "price": 4.594,
+                "date": "2026-12-20T23:59:59.000Z"
+              },
+              "slopePerBar": -0.021158,
+              "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+              "projectedPoint": {
+                "index": 548,
+                "date": "2026-12-31T23:59:59.000Z",
+                "price": 4.3613
+              },
+              "breakoutPrice": 4.3613,
+              "breakoutPriceAtLast": 4.3613,
+              "entryUpperRaw": 4.49210105263158,
+              "entryUpperPrice": 4.49
+            },
+            "stopLoss": 3.12,
+            "tp1": 4.57,
+            "tp2": 4.95,
+            "tp3": 5.43,
+            "volumeConfirmation": "STRONG",
+            "invalidReason": "GİRİŞ İÇİN UZAKLAŞTI – fiyat alçalan tepe trendi kırılım seviyesinin %3 üzerindedir.",
+            "confirmationPassed": true,
+            "confirmationCandleTime": "2026-08-16T23:59:59.000Z",
+            "confirmationCandleClose": 3.28,
+            "entryPrice": 4.82
+          },
+          "fallbackPlan": null
+        },
+        {
+          "id": "crypto-signal-2027-01-01T08:00:47.908Z-AAVEUSDT",
+          "symbol": "AAVEUSDT",
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "score": 51,
+          "grade": "NÖTR",
+          "status": "TARGET_REACHED",
+          "price": 94.47,
+          "fibonacci": {
+            "valid": true,
+            "status": "TARGET_REACHED",
+            "pointA": {
+              "type": "LOW",
+              "index": 340,
+              "price": 58.82,
+              "date": "2026-06-06T23:59:59.000Z"
+            },
+            "pointB": {
+              "type": "HIGH",
+              "index": 391,
+              "price": 102.49,
+              "date": "2026-07-27T23:59:59.000Z"
+            },
+            "pointC": {
+              "type": "LOW",
+              "index": 522,
+              "price": 72.91,
+              "date": "2026-12-05T23:59:59.000Z"
+            },
+            "range": 43.67,
+            "retracementRatio": 0.6774,
+            "entryTriggerPrice": 74.09,
+            "entryZoneLow": 74.09,
+            "entryZoneHigh": 102.04,
+            "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+            "descendingResistance": {
+              "valid": true,
+              "available": true,
+              "source": "POST_B_LAST_TWO_LOWER_HIGHS",
+              "reason": null,
+              "anchor1": {
+                "type": "HIGH",
+                "index": 536,
+                "price": 99.83,
+                "date": "2026-12-19T23:59:59.000Z"
+              },
+              "anchor2": {
+                "type": "HIGH",
+                "index": 542,
+                "price": 99.45,
+                "date": "2026-12-25T23:59:59.000Z"
+              },
+              "slopePerBar": -0.063333,
+              "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+              "projectedPoint": {
+                "index": 548,
+                "date": "2026-12-31T23:59:59.000Z",
+                "price": 99.07
+              },
+              "breakoutPrice": 99.07,
+              "breakoutPriceAtLast": 99.07,
+              "entryUpperRaw": 102.0421,
+              "entryUpperPrice": 102.04
+            },
+            "stopLoss": 71.45,
+            "tp1": 99.9,
+            "tp2": 107.23,
+            "tp3": 116.58,
+            "volumeConfirmation": "STRONG",
+            "invalidReason": "TP1'e ulaşmış eski yapıdan yeni giriş önerilmez.",
+            "confirmationPassed": true,
+            "confirmationCandleTime": "2026-12-06T23:59:59.000Z",
+            "confirmationCandleClose": 85.68,
+            "entryPrice": 94.47,
+            "riskRewardTp1": 0.24,
+            "riskRewardTp2": 0.55,
+            "riskRewardTp3": 0.96
+          },
+          "fallbackPlan": null
+        },
+        {
           "id": "crypto-signal-2026-12-31T08:00:47.240Z-ALGOUSDT",
           "symbol": "ALGOUSDT",
           "timestamp": "2026-12-31T08:00:47.240Z",
@@ -7763,6 +8136,11 @@
       ],
       "activity": [
         {
+          "timestamp": "2027-01-01T08:00:47.908Z",
+          "type": "CRYPTO_SCAN",
+          "message": "100 USDT paritesi tarandı; 5 aday kaydedildi."
+        },
+        {
           "timestamp": "2026-12-31T08:00:47.240Z",
           "type": "CRYPTO_SCAN",
           "message": "100 USDT paritesi tarandı; 5 aday kaydedildi."
@@ -8024,9 +8402,9 @@
         }
       ],
       "scanner": {
-        "timestamp": "2026-12-31T08:00:47.240Z",
+        "timestamp": "2027-01-01T08:00:47.908Z",
         "scanned": 100,
-        "successful": 89,
+        "successful": 91,
         "results": [
           {
             "symbol": "ALGOUSDT",
@@ -8034,26 +8412,26 @@
               "ok": true
             },
             "dataStatus": "OK",
-            "score": 73,
+            "score": 78,
             "grade": "A / AL ADAYI",
             "features": {
-              "price": 0.1178,
-              "ema20": 0.10520014851575463,
-              "ema50": 0.10001427562392952,
-              "ema200": 0.10110391435165299,
-              "ema20FiveDaysAgo": 0.10201780912368287,
-              "rsi": 61.286836901263904,
-              "atr": 0.009500699638725756,
-              "macd": 0.004604026573080469,
-              "macdSignal": 0.00391748152339323,
-              "macdHistogram": 0.0006865450496872389,
-              "previousHistogram": 0.00023723365887385033,
-              "histogramThreeBack": -0.00006157338948542057,
-              "volume": 273219,
-              "averageVolume": 236646.6,
-              "volumeRatio": 1.1545443712269687,
-              "turnover": 32185.1982,
-              "fiveDayReturn": 8.043657708887464
+              "price": 0.11242,
+              "ema20": 0.1058877534190161,
+              "ema50": 0.10050077462204939,
+              "ema200": 0.10122756322832875,
+              "ema20FiveDaysAgo": 0.10243230349285593,
+              "rsi": 56.5705111842621,
+              "atr": 0.009819221093102487,
+              "macd": 0.0046088826937282085,
+              "macdSignal": 0.004055761757460226,
+              "macdHistogram": 0.0005531209362679822,
+              "previousHistogram": 0.0006865450496872389,
+              "histogramThreeBack": -0.00012325771537107996,
+              "volume": 244373,
+              "averageVolume": 227166.35,
+              "volumeRatio": 1.0757447130703996,
+              "turnover": 27472.41266,
+              "fiveDayReturn": 5.687693898655644
             },
             "reasons": [
               "Fiyat EMA20 üzerinde",
@@ -8081,6 +8459,331 @@
                     "points": 8,
                     "maxPoints": 8,
                     "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "price_above_ema200",
+                    "label": "Fiyat EMA200 üzerinde",
+                    "points": 7,
+                    "maxPoints": 7,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "ema20_rising_5d",
+                    "label": "EMA20 son 5 günde yükseliyor",
+                    "points": 7,
+                    "maxPoints": 7,
+                    "passed": true,
+                    "detail": ""
+                  }
+                ]
+              },
+              "momentum": {
+                "score": 18,
+                "max": 25,
+                "items": [
+                  {
+                    "id": "rsi14",
+                    "label": "RSI14",
+                    "points": 10,
+                    "maxPoints": 10,
+                    "passed": true,
+                    "partial": false,
+                    "detail": "RSI 52–65 aralığında"
+                  },
+                  {
+                    "id": "macd_above_signal",
+                    "label": "MACD sinyal çizgisinin üzerinde",
+                    "points": 8,
+                    "maxPoints": 8,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "macd_histogram_strengthening",
+                    "label": "MACD histogramı pozitif ve güçleniyor",
+                    "points": 0,
+                    "maxPoints": 7,
+                    "passed": false,
+                    "detail": ""
+                  }
+                ]
+              },
+              "volumeLiquidity": {
+                "score": 5,
+                "max": 20,
+                "items": [
+                  {
+                    "id": "volume_ratio",
+                    "label": "Hacim oranı",
+                    "points": 5,
+                    "maxPoints": 10,
+                    "passed": true,
+                    "partial": true,
+                    "detail": "Hacim 20 günlük ortalamaya yakın"
+                  },
+                  {
+                    "id": "turnover",
+                    "label": "Likidite / işlem tutarı",
+                    "points": 0,
+                    "maxPoints": 10,
+                    "passed": false,
+                    "partial": false,
+                    "detail": "Günlük işlem tutarı 25 milyon USDT altında"
+                  }
+                ]
+              },
+              "entryQuality": {
+                "score": 25,
+                "max": 25,
+                "items": [
+                  {
+                    "id": "near_ema20",
+                    "label": "Fiyat EMA20'ye en fazla 1 ATR uzaklıkta",
+                    "points": 5,
+                    "maxPoints": 5,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "valid_fibonacci",
+                    "label": "Geçerli Fibonacci A–B–C yapısı",
+                    "points": 5,
+                    "maxPoints": 5,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "fibonacci_confirmation",
+                    "label": "Fibonacci dönüş teyidi",
+                    "points": 5,
+                    "maxPoints": 5,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "volume_confirmation",
+                    "label": "Dönüş hacmi güçlü",
+                    "points": 3,
+                    "maxPoints": 3,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "risk_reward",
+                    "label": "TP2 veya TP3 için en az 1:2 risk/getiri",
+                    "points": 7,
+                    "maxPoints": 7,
+                    "passed": true,
+                    "detail": ""
+                  }
+                ]
+              },
+              "penalties": {
+                "score": 0,
+                "items": [
+                  {
+                    "id": "rsi_overbought",
+                    "label": "RSI aşırı yüksek",
+                    "points": 0,
+                    "maxPoints": -10,
+                    "applied": false,
+                    "detail": ""
+                  },
+                  {
+                    "id": "extended_above_ema20",
+                    "label": "Fiyat EMA20'den aşırı uzak",
+                    "points": 0,
+                    "maxPoints": -10,
+                    "applied": false,
+                    "detail": ""
+                  },
+                  {
+                    "id": "five_day_runup",
+                    "label": "Son 5 günde aşırı yükseliş",
+                    "points": 0,
+                    "maxPoints": -5,
+                    "applied": false,
+                    "detail": ""
+                  },
+                  {
+                    "id": "low_volume",
+                    "label": "Hacim çok düşük",
+                    "points": 0,
+                    "maxPoints": -10,
+                    "applied": false,
+                    "detail": ""
+                  },
+                  {
+                    "id": "weakening_macd_histogram",
+                    "label": "MACD histogramı zayıflıyor",
+                    "points": 0,
+                    "maxPoints": -5,
+                    "applied": false,
+                    "detail": ""
+                  }
+                ]
+              },
+              "positiveTotal": 78,
+              "rawTotal": 78,
+              "total": 78,
+              "maximum": 100,
+              "capped": false
+            },
+            "fibonacci": {
+              "valid": true,
+              "status": "ACTIVE",
+              "pointA": {
+                "type": "LOW",
+                "index": 508,
+                "price": 0.06967,
+                "date": "2026-11-21T23:59:59.000Z"
+              },
+              "pointB": {
+                "type": "HIGH",
+                "index": 523,
+                "price": 0.14027,
+                "date": "2026-12-06T23:59:59.000Z"
+              },
+              "pointC": {
+                "type": "LOW",
+                "index": 531,
+                "price": 0.08967,
+                "date": "2026-12-14T23:59:59.000Z"
+              },
+              "range": 0.07,
+              "retracementRatio": 0.7167,
+              "entryTriggerPrice": 0.09,
+              "entryZoneLow": 0.09,
+              "entryZoneHigh": 0.11,
+              "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+              "descendingResistance": {
+                "valid": true,
+                "available": true,
+                "source": "POST_B_LAST_TWO_LOWER_HIGHS",
+                "reason": null,
+                "anchor1": {
+                  "type": "HIGH",
+                  "index": 537,
+                  "price": 0.11617,
+                  "date": "2026-12-20T23:59:59.000Z"
+                },
+                "anchor2": {
+                  "type": "HIGH",
+                  "index": 541,
+                  "price": 0.11443,
+                  "date": "2026-12-24T23:59:59.000Z"
+                },
+                "slopePerBar": -0.000435,
+                "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+                "projectedPoint": {
+                  "index": 548,
+                  "date": "2026-12-31T23:59:59.000Z",
+                  "price": 0.1114
+                },
+                "breakoutPrice": 0.1114,
+                "breakoutPriceAtLast": 0.1114,
+                "entryUpperRaw": 0.11472655000000001,
+                "entryUpperPrice": 0.11
+              },
+              "stopLoss": 0.09,
+              "tp1": 0.13,
+              "tp2": 0.15,
+              "tp3": 0.16,
+              "volumeConfirmation": "STRONG",
+              "invalidReason": null,
+              "confirmationPassed": true,
+              "confirmationCandleTime": "2026-12-15T23:59:59.000Z",
+              "confirmationCandleClose": 0.1,
+              "entryPrice": 0.11,
+              "riskRewardTp1": 0.78,
+              "riskRewardTp2": 1.68,
+              "riskRewardTp3": 2.12
+            },
+            "timestamp": "2027-01-01T08:00:39.815Z",
+            "precision": {
+              "status": "VALIDATED",
+              "dataQuality": "PASSED",
+              "calibration": "KALIBRE_EDILMEDI",
+              "marketRegime": "UNKNOWN",
+              "marketRegimeReason": "XU100 verisi doğrulanamadı.",
+              "breadth": null,
+              "relativeStrengthRank": 2,
+              "relativeStrengthPercentile": 0.02197802197802198,
+              "rs20": 0.04721986591517102,
+              "rs60": 0.5741275984303671,
+              "indicators": {
+                "adx": 32.20699598874618,
+                "atrPercent": 8.734407661539304,
+                "volumeZScore": -1.4045322018049036
+              },
+              "errors": [],
+              "affectsScore": false
+            },
+            "fallbackPlan": null,
+            "price": 0.11242,
+            "ema20": 0.1058877534190161,
+            "ema50": 0.10050077462204939,
+            "ema200": 0.10122756322832875,
+            "rsi": 56.5705111842621,
+            "macd": 0.0046088826937282085,
+            "atr": 0.009819221093102487,
+            "volumeRatio": 1.0757447130703996,
+            "turnover": 27472.41266
+          },
+          {
+            "symbol": "HYPEUSDT",
+            "validation": {
+              "ok": true
+            },
+            "dataStatus": "OK",
+            "score": 65,
+            "grade": "A / AL ADAYI",
+            "features": {
+              "price": 70.09,
+              "ema20": 66.69983319100412,
+              "ema50": 67.53502109064956,
+              "ema200": 67.92663450574538,
+              "ema20FiveDaysAgo": 65.99809542963068,
+              "rsi": 57.70775622559115,
+              "atr": 3.857357704670109,
+              "macd": 1.0062035287354405,
+              "macdSignal": 0.748501994399011,
+              "macdHistogram": 0.2577015343364295,
+              "previousHistogram": 0.13650253010860958,
+              "histogramThreeBack": 0.729508762624931,
+              "volume": 934.931,
+              "averageVolume": 919.6320000000002,
+              "volumeRatio": 1.0166360022269776,
+              "turnover": 65529.31379000001,
+              "fiveDayReturn": 0.9505977243266628
+            },
+            "reasons": [
+              "Fiyat EMA20 üzerinde",
+              "Fiyat EMA200 üzerinde",
+              "EMA20 son 5 günde yükseliyor"
+            ],
+            "risks": [],
+            "scoreBreakdown": {
+              "trend": {
+                "score": 22,
+                "max": 30,
+                "items": [
+                  {
+                    "id": "price_above_ema20",
+                    "label": "Fiyat EMA20 üzerinde",
+                    "points": 8,
+                    "maxPoints": 8,
+                    "passed": true,
+                    "detail": ""
+                  },
+                  {
+                    "id": "ema20_above_ema50",
+                    "label": "EMA20 EMA50 üzerinde",
+                    "points": 0,
+                    "maxPoints": 8,
+                    "passed": false,
                     "detail": ""
                   },
                   {
@@ -8163,9 +8866,9 @@
                   {
                     "id": "near_ema20",
                     "label": "Fiyat EMA20'ye en fazla 1 ATR uzaklıkta",
-                    "points": 0,
+                    "points": 5,
                     "maxPoints": 5,
-                    "passed": false,
+                    "passed": true,
                     "detail": ""
                   },
                   {
@@ -8179,9 +8882,9 @@
                   {
                     "id": "fibonacci_confirmation",
                     "label": "Fibonacci dönüş teyidi",
-                    "points": 5,
+                    "points": 0,
                     "maxPoints": 5,
-                    "passed": true,
+                    "passed": false,
                     "detail": ""
                   },
                   {
@@ -8247,80 +8950,62 @@
                   }
                 ]
               },
-              "positiveTotal": 73,
-              "rawTotal": 73,
-              "total": 73,
+              "positiveTotal": 65,
+              "rawTotal": 65,
+              "total": 65,
               "maximum": 100,
               "capped": false
             },
             "fibonacci": {
               "valid": true,
-              "status": "ENTRY_TOO_FAR",
+              "status": "ENTRY_RESISTANCE_UNAVAILABLE",
               "pointA": {
                 "type": "LOW",
-                "index": 509,
-                "price": 0.06967,
-                "date": "2026-11-21T23:59:59.000Z"
+                "index": 275,
+                "price": 34.49,
+                "date": "2026-04-02T23:59:59.000Z"
               },
               "pointB": {
                 "type": "HIGH",
-                "index": 524,
-                "price": 0.14027,
-                "date": "2026-12-06T23:59:59.000Z"
+                "index": 350,
+                "price": 76.86,
+                "date": "2026-06-16T23:59:59.000Z"
               },
               "pointC": {
                 "type": "LOW",
-                "index": 532,
-                "price": 0.08967,
-                "date": "2026-12-14T23:59:59.000Z"
+                "index": 397,
+                "price": 51.28,
+                "date": "2026-08-02T23:59:59.000Z"
               },
-              "range": 0.07,
-              "retracementRatio": 0.7167,
-              "entryTriggerPrice": 0.09,
-              "entryZoneLow": 0.09,
-              "entryZoneHigh": 0.12,
-              "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
+              "range": 42.37,
+              "retracementRatio": 0.6037,
+              "entryTriggerPrice": 52.42,
+              "entryZoneLow": 52.42,
+              "entryZoneHigh": null,
+              "entryUpperSource": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
               "descendingResistance": {
-                "valid": true,
-                "available": true,
-                "source": "POST_B_LAST_TWO_LOWER_HIGHS",
-                "reason": null,
-                "anchor1": {
-                  "type": "HIGH",
-                  "index": 538,
-                  "price": 0.11617,
-                  "date": "2026-12-20T23:59:59.000Z"
-                },
-                "anchor2": {
-                  "type": "HIGH",
-                  "index": 542,
-                  "price": 0.11443,
-                  "date": "2026-12-24T23:59:59.000Z"
-                },
-                "slopePerBar": -0.000435,
-                "lastCompletedCandleTime": "2026-12-30T23:59:59.000Z",
-                "projectedPoint": {
-                  "index": 548,
-                  "date": "2026-12-30T23:59:59.000Z",
-                  "price": 0.1118
-                },
-                "breakoutPrice": 0.1118,
-                "breakoutPriceAtLast": 0.1118,
-                "entryUpperRaw": 0.11517460000000002,
-                "entryUpperPrice": 0.12
+                "valid": false,
+                "available": false,
+                "source": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
+                "reason": "En güncel günlük tepe çifti alçalan trend oluşturmuyor.",
+                "anchor1": null,
+                "anchor2": null,
+                "slopePerBar": null,
+                "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
+                "projectedPoint": null,
+                "breakoutPrice": null,
+                "breakoutPriceAtLast": null,
+                "entryUpperRaw": null,
+                "entryUpperPrice": null
               },
-              "stopLoss": 0.09,
-              "tp1": 0.13,
-              "tp2": 0.15,
-              "tp3": 0.16,
+              "stopLoss": 50.25,
+              "tp1": 77.46,
+              "tp2": 84.58,
+              "tp3": 93.65,
               "volumeConfirmation": "STRONG",
-              "invalidReason": "GİRİŞ İÇİN UZAKLAŞTI – fiyat alçalan tepe trendi kırılım seviyesinin %3 üzerindedir.",
-              "confirmationPassed": true,
-              "confirmationCandleTime": "2026-12-15T23:59:59.000Z",
-              "confirmationCandleClose": 0.1,
-              "entryPrice": 0.12
+              "invalidReason": "Giriş üst seviyesi oluşturulmadı: En güncel günlük tepe çifti alçalan trend oluşturmuyor."
             },
-            "timestamp": "2026-12-31T08:00:40.559Z",
+            "timestamp": "2027-01-01T08:00:39.521Z",
             "precision": {
               "status": "VALIDATED",
               "dataQuality": "PASSED",
@@ -8328,64 +9013,63 @@
               "marketRegime": "UNKNOWN",
               "marketRegimeReason": "XU100 verisi doğrulanamadı.",
               "breadth": null,
-              "relativeStrengthRank": 2,
-              "relativeStrengthPercentile": 0.02247191011235955,
-              "rs20": 0.1586800306421987,
-              "rs60": 0.5933118739798489,
+              "relativeStrengthRank": 7,
+              "relativeStrengthPercentile": 0.07692307692307693,
+              "rs20": 0.11518736945799968,
+              "rs60": 0.1652868402584805,
               "indicators": {
-                "adx": 31.684469105657147,
-                "atrPercent": 8.065110049852086,
-                "volumeZScore": 0.6626479893093913
+                "adx": 30.031889853334416,
+                "atrPercent": 5.503435161463988,
+                "volumeZScore": -1.3804162420666444
               },
               "errors": [],
               "affectsScore": false
             },
             "fallbackPlan": null,
-            "price": 0.1178,
-            "ema20": 0.10520014851575463,
-            "ema50": 0.10001427562392952,
-            "ema200": 0.10110391435165299,
-            "rsi": 61.286836901263904,
-            "macd": 0.004604026573080469,
-            "atr": 0.009500699638725756,
-            "volumeRatio": 1.1545443712269687,
-            "turnover": 32185.1982
+            "price": 70.09,
+            "ema20": 66.69983319100412,
+            "ema50": 67.53502109064956,
+            "ema200": 67.92663450574538,
+            "rsi": 57.70775622559115,
+            "macd": 1.0062035287354405,
+            "atr": 3.857357704670109,
+            "volumeRatio": 1.0166360022269776,
+            "turnover": 65529.31379000001
           },
           {
-            "symbol": "AAVEUSDT",
+            "symbol": "NEARUSDT",
             "validation": {
               "ok": true
             },
             "dataStatus": "OK",
-            "score": 68,
-            "grade": "A / AL ADAYI",
+            "score": 56,
+            "grade": "NÖTR",
             "features": {
-              "price": 96.78,
-              "ema20": 93.49195497588522,
-              "ema50": 99.5821391733493,
-              "ema200": 115.04988155284958,
-              "ema20FiveDaysAgo": 92.70863188788809,
-              "rsi": 53.02161518770742,
-              "atr": 5.620741777379446,
-              "macd": -0.19507746866821662,
-              "macdSignal": -1.0519592775916233,
-              "macdHistogram": 0.8568818089234067,
-              "previousHistogram": 0.7543225486518346,
-              "histogramThreeBack": 1.0629462511687382,
-              "volume": 61.102,
-              "averageVolume": 34.363299999999995,
-              "volumeRatio": 1.778117933958613,
-              "turnover": 5913.4515599999995,
-              "fiveDayReturn": 2.2395943376294136
+              "price": 2.504,
+              "ema20": 2.4104492364700203,
+              "ema50": 2.771918739676394,
+              "ema200": 2.8893396275635985,
+              "ema20FiveDaysAgo": 2.436939958021244,
+              "rsi": 50.51422344645825,
+              "atr": 0.19668058462736654,
+              "macd": -0.12377450746215324,
+              "macdSignal": -0.18687879420433656,
+              "macdHistogram": 0.06310428674218332,
+              "previousHistogram": 0.05380566747815155,
+              "histogramThreeBack": 0.02317325480642951,
+              "volume": 46631.1,
+              "averageVolume": 33387.225,
+              "volumeRatio": 1.3966749258136908,
+              "turnover": 116764.2744,
+              "fiveDayReturn": 10.894596988485382
             },
             "reasons": [
-              "Fiyat EMA20 üzerinde",
-              "EMA20 son 5 günde yükseliyor"
+              "Fiyat EMA20 üzerinde"
             ],
             "risks": [],
             "scoreBreakdown": {
               "trend": {
-                "score": 15,
+                "score": 8,
                 "max": 30,
                 "items": [
                   {
@@ -8415,25 +9099,25 @@
                   {
                     "id": "ema20_rising_5d",
                     "label": "EMA20 son 5 günde yükseliyor",
-                    "points": 7,
+                    "points": 0,
                     "maxPoints": 7,
-                    "passed": true,
+                    "passed": false,
                     "detail": ""
                   }
                 ]
               },
               "momentum": {
-                "score": 25,
+                "score": 20,
                 "max": 25,
                 "items": [
                   {
                     "id": "rsi14",
                     "label": "RSI14",
-                    "points": 10,
+                    "points": 5,
                     "maxPoints": 10,
                     "passed": true,
-                    "partial": false,
-                    "detail": "RSI 52–65 aralığında"
+                    "partial": true,
+                    "detail": "RSI kabul edilebilir aralıkta"
                   },
                   {
                     "id": "macd_above_signal",
@@ -8568,38 +9252,38 @@
                   }
                 ]
               },
-              "positiveTotal": 68,
-              "rawTotal": 68,
-              "total": 68,
+              "positiveTotal": 56,
+              "rawTotal": 56,
+              "total": 56,
               "maximum": 100,
               "capped": false
             },
             "fibonacci": {
               "valid": true,
-              "status": "ACTIVE",
+              "status": "ENTRY_TOO_FAR",
               "pointA": {
                 "type": "LOW",
-                "index": 341,
-                "price": 58.82,
-                "date": "2026-06-06T23:59:59.000Z"
+                "index": 271,
+                "price": 1.136,
+                "date": "2026-03-29T23:59:59.000Z"
               },
               "pointB": {
                 "type": "HIGH",
-                "index": 392,
-                "price": 102.49,
-                "date": "2026-07-27T23:59:59.000Z"
+                "index": 337,
+                "price": 3.086,
+                "date": "2026-06-03T23:59:59.000Z"
               },
               "pointC": {
                 "type": "LOW",
-                "index": 523,
-                "price": 72.91,
-                "date": "2026-12-05T23:59:59.000Z"
+                "index": 406,
+                "price": 1.539,
+                "date": "2026-08-11T23:59:59.000Z"
               },
-              "range": 43.67,
-              "retracementRatio": 0.6774,
-              "entryTriggerPrice": 74.09,
-              "entryZoneLow": 74.09,
-              "entryZoneHigh": 102.11,
+              "range": 1.95,
+              "retracementRatio": 0.7933,
+              "entryTriggerPrice": 1.59,
+              "entryZoneLow": 1.59,
+              "entryZoneHigh": 1.86,
               "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
               "descendingResistance": {
                 "valid": true,
@@ -8608,43 +9292,40 @@
                 "reason": null,
                 "anchor1": {
                   "type": "HIGH",
-                  "index": 537,
-                  "price": 99.83,
-                  "date": "2026-12-19T23:59:59.000Z"
+                  "index": 525,
+                  "price": 3.04,
+                  "date": "2026-12-08T23:59:59.000Z"
                 },
                 "anchor2": {
                   "type": "HIGH",
-                  "index": 543,
-                  "price": 99.45,
-                  "date": "2026-12-25T23:59:59.000Z"
+                  "index": 536,
+                  "price": 2.45,
+                  "date": "2026-12-19T23:59:59.000Z"
                 },
-                "slopePerBar": -0.063333,
-                "lastCompletedCandleTime": "2026-12-30T23:59:59.000Z",
+                "slopePerBar": -0.053636,
+                "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
                 "projectedPoint": {
                   "index": 548,
-                  "date": "2026-12-30T23:59:59.000Z",
-                  "price": 99.1333
+                  "date": "2026-12-31T23:59:59.000Z",
+                  "price": 1.8064
                 },
-                "breakoutPrice": 99.1333,
-                "breakoutPriceAtLast": 99.1333,
-                "entryUpperRaw": 102.10733333333334,
-                "entryUpperPrice": 102.11
+                "breakoutPrice": 1.8064,
+                "breakoutPriceAtLast": 1.8064,
+                "entryUpperRaw": 1.8605545454545458,
+                "entryUpperPrice": 1.86
               },
-              "stopLoss": 71.45,
-              "tp1": 99.9,
-              "tp2": 107.23,
-              "tp3": 116.58,
+              "stopLoss": 1.51,
+              "tp1": 2.74,
+              "tp2": 3.07,
+              "tp3": 3.49,
               "volumeConfirmation": "STRONG",
-              "invalidReason": null,
+              "invalidReason": "GİRİŞ İÇİN UZAKLAŞTI – fiyat alçalan tepe trendi kırılım seviyesinin %3 üzerindedir.",
               "confirmationPassed": true,
-              "confirmationCandleTime": "2026-12-06T23:59:59.000Z",
-              "confirmationCandleClose": 85.68,
-              "entryPrice": 96.78,
-              "riskRewardTp1": 0.12,
-              "riskRewardTp2": 0.41,
-              "riskRewardTp3": 0.78
+              "confirmationCandleTime": "2026-08-12T23:59:59.000Z",
+              "confirmationCandleClose": 1.62,
+              "entryPrice": 2.5
             },
-            "timestamp": "2026-12-31T08:00:41.763Z",
+            "timestamp": "2027-01-01T08:00:38.608Z",
             "precision": {
               "status": "VALIDATED",
               "dataQuality": "PASSED",
@@ -8652,28 +9333,28 @@
               "marketRegime": "UNKNOWN",
               "marketRegimeReason": "XU100 verisi doğrulanamadı.",
               "breadth": null,
-              "relativeStrengthRank": 22,
-              "relativeStrengthPercentile": 0.24719101123595505,
-              "rs20": 0.004249531010460661,
-              "rs60": 0.07572331549942524,
+              "relativeStrengthRank": 56,
+              "relativeStrengthPercentile": 0.6153846153846154,
+              "rs20": -0.07368729754166725,
+              "rs60": -0.0463311481197195,
               "indicators": {
-                "adx": 25.90404221408197,
-                "atrPercent": 5.8077513715431355,
-                "volumeZScore": 0.4664113867955114
+                "adx": 45.6962972400745,
+                "atrPercent": 7.854655935597705,
+                "volumeZScore": -0.6962941626133471
               },
               "errors": [],
               "affectsScore": false
             },
             "fallbackPlan": null,
-            "price": 96.78,
-            "ema20": 93.49195497588522,
-            "ema50": 99.5821391733493,
-            "ema200": 115.04988155284958,
-            "rsi": 53.02161518770742,
-            "macd": -0.19507746866821662,
-            "atr": 5.620741777379446,
-            "volumeRatio": 1.778117933958613,
-            "turnover": 5913.4515599999995
+            "price": 2.504,
+            "ema20": 2.4104492364700203,
+            "ema50": 2.771918739676394,
+            "ema200": 2.8893396275635985,
+            "rsi": 50.51422344645825,
+            "macd": -0.12377450746215324,
+            "atr": 0.19668058462736654,
+            "volumeRatio": 1.3966749258136908,
+            "turnover": 116764.2744
           },
           {
             "symbol": "UNIUSDT",
@@ -8681,26 +9362,26 @@
               "ok": true
             },
             "dataStatus": "OK",
-            "score": 63,
-            "grade": "A / AL ADAYI",
+            "score": 56,
+            "grade": "NÖTR",
             "features": {
-              "price": 4.897,
-              "ema20": 4.434674355801088,
-              "ema50": 4.782625951539016,
-              "ema200": 5.2792636518968195,
-              "ema20FiveDaysAgo": 4.302620489407566,
-              "rsi": 61.86660635203196,
-              "atr": 0.2758606315313156,
-              "macd": 0.04199355019214579,
-              "macdSignal": -0.0578233334547354,
-              "macdHistogram": 0.09981688364688118,
-              "previousHistogram": 0.08752541755419659,
-              "histogramThreeBack": 0.1029795973820562,
-              "volume": 814.98,
-              "averageVolume": 443.3905,
-              "volumeRatio": 1.8380637383976428,
-              "turnover": 3990.95706,
-              "fiveDayReturn": 9.995507637017088
+              "price": 4.824,
+              "ema20": 4.471752988581937,
+              "ema50": 4.7842484633289555,
+              "ema200": 5.275197459313121,
+              "ema20FiveDaysAgo": 4.325799490416369,
+              "rsi": 59.48579809138496,
+              "atr": 0.2762277292790788,
+              "macd": 0.06487272319910442,
+              "macdSignal": -0.03328412212396743,
+              "macdHistogram": 0.09815684532307185,
+              "previousHistogram": 0.09981688364688118,
+              "histogramThreeBack": 0.09967503524712172,
+              "volume": 1844.71,
+              "averageVolume": 474.3785,
+              "volumeRatio": 3.8886880413003544,
+              "turnover": 8898.88104,
+              "fiveDayReturn": 6.115266168059819
             },
             "reasons": [
               "Fiyat EMA20 üzerinde",
@@ -8747,7 +9428,7 @@
                 ]
               },
               "momentum": {
-                "score": 25,
+                "score": 18,
                 "max": 25,
                 "items": [
                   {
@@ -8770,9 +9451,9 @@
                   {
                     "id": "macd_histogram_strengthening",
                     "label": "MACD histogramı pozitif ve güçleniyor",
-                    "points": 7,
+                    "points": 0,
                     "maxPoints": 7,
-                    "passed": true,
+                    "passed": false,
                     "detail": ""
                   }
                 ]
@@ -8892,9 +9573,9 @@
                   }
                 ]
               },
-              "positiveTotal": 63,
-              "rawTotal": 63,
-              "total": 63,
+              "positiveTotal": 56,
+              "rawTotal": 56,
+              "total": 56,
               "maximum": 100,
               "capped": false
             },
@@ -8903,19 +9584,19 @@
               "status": "ENTRY_TOO_FAR",
               "pointA": {
                 "type": "LOW",
-                "index": 341,
+                "index": 340,
                 "price": 2.321,
                 "date": "2026-06-06T23:59:59.000Z"
               },
               "pointB": {
                 "type": "HIGH",
-                "index": 396,
+                "index": 395,
                 "price": 4.564,
                 "date": "2026-07-31T23:59:59.000Z"
               },
               "pointC": {
                 "type": "LOW",
-                "index": 410,
+                "index": 409,
                 "price": 3.183,
                 "date": "2026-08-14T23:59:59.000Z"
               },
@@ -8923,7 +9604,7 @@
               "retracementRatio": 0.6157,
               "entryTriggerPrice": 3.24,
               "entryZoneLow": 3.24,
-              "entryZoneHigh": 4.51,
+              "entryZoneHigh": 4.49,
               "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
               "descendingResistance": {
                 "valid": true,
@@ -8932,27 +9613,27 @@
                 "reason": null,
                 "anchor1": {
                   "type": "HIGH",
-                  "index": 519,
+                  "index": 518,
                   "price": 4.996,
                   "date": "2026-12-01T23:59:59.000Z"
                 },
                 "anchor2": {
                   "type": "HIGH",
-                  "index": 538,
+                  "index": 537,
                   "price": 4.594,
                   "date": "2026-12-20T23:59:59.000Z"
                 },
                 "slopePerBar": -0.021158,
-                "lastCompletedCandleTime": "2026-12-30T23:59:59.000Z",
+                "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
                 "projectedPoint": {
                   "index": 548,
-                  "date": "2026-12-30T23:59:59.000Z",
-                  "price": 4.3824
+                  "date": "2026-12-31T23:59:59.000Z",
+                  "price": 4.3613
                 },
-                "breakoutPrice": 4.3824,
-                "breakoutPriceAtLast": 4.3824,
-                "entryUpperRaw": 4.513893684210527,
-                "entryUpperPrice": 4.51
+                "breakoutPrice": 4.3613,
+                "breakoutPriceAtLast": 4.3613,
+                "entryUpperRaw": 4.49210105263158,
+                "entryUpperPrice": 4.49
               },
               "stopLoss": 3.12,
               "tp1": 4.57,
@@ -8963,9 +9644,9 @@
               "confirmationPassed": true,
               "confirmationCandleTime": "2026-08-16T23:59:59.000Z",
               "confirmationCandleClose": 3.28,
-              "entryPrice": 4.9
+              "entryPrice": 4.82
             },
-            "timestamp": "2026-12-31T08:00:40.804Z",
+            "timestamp": "2027-01-01T08:00:39.816Z",
             "precision": {
               "status": "VALIDATED",
               "dataQuality": "PASSED",
@@ -8973,60 +9654,58 @@
               "marketRegime": "UNKNOWN",
               "marketRegimeReason": "XU100 verisi doğrulanamadı.",
               "breadth": null,
-              "relativeStrengthRank": 12,
-              "relativeStrengthPercentile": 0.1348314606741573,
-              "rs20": 0.24525891722108528,
-              "rs60": 0.037750318267180116,
+              "relativeStrengthRank": 8,
+              "relativeStrengthPercentile": 0.08791208791208792,
+              "rs20": 0.23014358871929463,
+              "rs60": 0.04157992326430748,
               "indicators": {
-                "adx": 31.19684154729118,
-                "atrPercent": 5.633257740071791,
-                "volumeZScore": 1.3913958183715254
+                "adx": 34.02319992088286,
+                "atrPercent": 5.726113791025679,
+                "volumeZScore": 1.3253557618315281
               },
               "errors": [],
               "affectsScore": false
             },
             "fallbackPlan": null,
-            "price": 4.897,
-            "ema20": 4.434674355801088,
-            "ema50": 4.782625951539016,
-            "ema200": 5.2792636518968195,
-            "rsi": 61.86660635203196,
-            "macd": 0.04199355019214579,
-            "atr": 0.2758606315313156,
-            "volumeRatio": 1.8380637383976428,
-            "turnover": 3990.95706
+            "price": 4.824,
+            "ema20": 4.471752988581937,
+            "ema50": 4.7842484633289555,
+            "ema200": 5.275197459313121,
+            "rsi": 59.48579809138496,
+            "macd": 0.06487272319910442,
+            "atr": 0.2762277292790788,
+            "volumeRatio": 3.8886880413003544,
+            "turnover": 8898.88104
           },
           {
-            "symbol": "DIAUSDT",
+            "symbol": "AAVEUSDT",
             "validation": {
               "ok": true
             },
             "dataStatus": "OK",
-            "score": 58,
+            "score": 51,
             "grade": "NÖTR",
             "features": {
-              "price": 0.15,
-              "ema20": 0.13375958919775777,
-              "ema50": 0.1251950134051108,
-              "ema200": 0.14523721006579607,
-              "ema20FiveDaysAgo": 0.12004421010716929,
-              "rsi": 58.687204177514666,
-              "atr": 0.021871640783146913,
-              "macd": 0.014171649849565593,
-              "macdSignal": 0.010082921477608652,
-              "macdHistogram": 0.004088728371956941,
-              "previousHistogram": 0.005600339545138932,
-              "histogramThreeBack": 0.007168380763829444,
-              "volume": 1617.2,
-              "averageVolume": 1720.28,
-              "volumeRatio": 0.9400795219382891,
-              "turnover": 242.57999999999998,
-              "fiveDayReturn": -4.882688649334188
+              "price": 94.47,
+              "ema20": 93.58510212103901,
+              "ema50": 99.38166312874834,
+              "ema200": 114.85063815608979,
+              "ema20FiveDaysAgo": 92.86495266047017,
+              "rsi": 50.33705420249451,
+              "atr": 5.735688793280914,
+              "macd": -0.12893863444359965,
+              "macdSignal": -0.8673551489620186,
+              "macdHistogram": 0.7384165145184189,
+              "previousHistogram": 0.8568818089234067,
+              "histogramThreeBack": 1.1630404572196305,
+              "volume": 70.667,
+              "averageVolume": 37.0407,
+              "volumeRatio": 1.907820316570691,
+              "turnover": 6675.91149,
+              "fiveDayReturn": 0.12718600953895987
             },
             "reasons": [
               "Fiyat EMA20 üzerinde",
-              "EMA20 EMA50 üzerinde",
-              "Fiyat EMA200 üzerinde",
               "EMA20 son 5 günde yükseliyor"
             ],
             "risks": [
@@ -9034,7 +9713,7 @@
             ],
             "scoreBreakdown": {
               "trend": {
-                "score": 30,
+                "score": 15,
                 "max": 30,
                 "items": [
                   {
@@ -9048,17 +9727,17 @@
                   {
                     "id": "ema20_above_ema50",
                     "label": "EMA20 EMA50 üzerinde",
-                    "points": 8,
+                    "points": 0,
                     "maxPoints": 8,
-                    "passed": true,
+                    "passed": false,
                     "detail": ""
                   },
                   {
                     "id": "price_above_ema200",
                     "label": "Fiyat EMA200 üzerinde",
-                    "points": 7,
+                    "points": 0,
                     "maxPoints": 7,
-                    "passed": true,
+                    "passed": false,
                     "detail": ""
                   },
                   {
@@ -9072,17 +9751,17 @@
                 ]
               },
               "momentum": {
-                "score": 18,
+                "score": 13,
                 "max": 25,
                 "items": [
                   {
                     "id": "rsi14",
                     "label": "RSI14",
-                    "points": 10,
+                    "points": 5,
                     "maxPoints": 10,
                     "passed": true,
-                    "partial": false,
-                    "detail": "RSI 52–65 aralığında"
+                    "partial": true,
+                    "detail": "RSI kabul edilebilir aralıkta"
                   },
                   {
                     "id": "macd_above_signal",
@@ -9103,17 +9782,17 @@
                 ]
               },
               "volumeLiquidity": {
-                "score": 5,
+                "score": 10,
                 "max": 20,
                 "items": [
                   {
                     "id": "volume_ratio",
                     "label": "Hacim oranı",
-                    "points": 5,
+                    "points": 10,
                     "maxPoints": 10,
                     "passed": true,
-                    "partial": true,
-                    "detail": "Hacim 20 günlük ortalamaya yakın"
+                    "partial": false,
+                    "detail": "Hacim 20 günlük ortalamanın en az 1,20 katı"
                   },
                   {
                     "id": "turnover",
@@ -9127,7 +9806,7 @@
                 ]
               },
               "entryQuality": {
-                "score": 10,
+                "score": 18,
                 "max": 25,
                 "items": [
                   {
@@ -9149,17 +9828,17 @@
                   {
                     "id": "fibonacci_confirmation",
                     "label": "Fibonacci dönüş teyidi",
-                    "points": 0,
+                    "points": 5,
                     "maxPoints": 5,
-                    "passed": false,
+                    "passed": true,
                     "detail": ""
                   },
                   {
                     "id": "volume_confirmation",
                     "label": "Dönüş hacmi güçlü",
-                    "points": 0,
+                    "points": 3,
                     "maxPoints": 3,
-                    "passed": false,
+                    "passed": true,
                     "detail": ""
                   },
                   {
@@ -9217,379 +9896,83 @@
                   }
                 ]
               },
-              "positiveTotal": 63,
-              "rawTotal": 58,
-              "total": 58,
+              "positiveTotal": 56,
+              "rawTotal": 51,
+              "total": 51,
               "maximum": 100,
               "capped": false
             },
             "fibonacci": {
               "valid": true,
-              "status": "ENTRY_RESISTANCE_UNAVAILABLE",
+              "status": "TARGET_REACHED",
               "pointA": {
+                "type": "LOW",
+                "index": 340,
+                "price": 58.82,
+                "date": "2026-06-06T23:59:59.000Z"
+              },
+              "pointB": {
+                "type": "HIGH",
+                "index": 391,
+                "price": 102.49,
+                "date": "2026-07-27T23:59:59.000Z"
+              },
+              "pointC": {
                 "type": "LOW",
                 "index": 522,
-                "price": 0.09,
-                "date": "2026-12-04T23:59:59.000Z"
-              },
-              "pointB": {
-                "type": "HIGH",
-                "index": 541,
-                "price": 0.3482,
-                "date": "2026-12-23T23:59:59.000Z"
-              },
-              "pointC": {
-                "type": "LOW",
-                "index": 545,
-                "price": 0.1436,
-                "date": "2026-12-27T23:59:59.000Z"
-              },
-              "range": 0.26,
-              "retracementRatio": 0.7924,
-              "entryTriggerPrice": 0.15,
-              "entryZoneLow": 0.15,
-              "entryZoneHigh": null,
-              "entryUpperSource": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
-              "descendingResistance": {
-                "valid": false,
-                "available": false,
-                "source": "NO_DESCENDING_DAILY_HIGH_TRENDLINE",
-                "reason": "B sonrası iki noktadan oluşan teyitli günlük alçalan tepe trendi bulunamadı.",
-                "anchor1": null,
-                "anchor2": null,
-                "slopePerBar": null,
-                "lastCompletedCandleTime": "2026-12-30T23:59:59.000Z",
-                "projectedPoint": null,
-                "breakoutPrice": null,
-                "breakoutPriceAtLast": null,
-                "entryUpperRaw": null,
-                "entryUpperPrice": null
-              },
-              "stopLoss": 0.14,
-              "tp1": 0.3,
-              "tp2": 0.35,
-              "tp3": 0.4,
-              "volumeConfirmation": "WEAK",
-              "invalidReason": "Giriş üst seviyesi oluşturulmadı: B sonrası iki noktadan oluşan teyitli günlük alçalan tepe trendi bulunamadı."
-            },
-            "timestamp": "2026-12-31T08:00:44.277Z",
-            "precision": {
-              "status": "VALIDATED",
-              "dataQuality": "PASSED",
-              "calibration": "KALIBRE_EDILMEDI",
-              "marketRegime": "UNKNOWN",
-              "marketRegimeReason": "XU100 verisi doğrulanamadı.",
-              "breadth": null,
-              "relativeStrengthRank": 1,
-              "relativeStrengthPercentile": 0.011235955056179775,
-              "rs20": 0.5806900673613462,
-              "rs60": 0.38716372151713796,
-              "indicators": {
-                "adx": 74.48510999372401,
-                "atrPercent": 14.581093855431277,
-                "volumeZScore": -0.3509212744093111
-              },
-              "errors": [],
-              "affectsScore": false
-            },
-            "fallbackPlan": null,
-            "price": 0.15,
-            "ema20": 0.13375958919775777,
-            "ema50": 0.1251950134051108,
-            "ema200": 0.14523721006579607,
-            "rsi": 58.687204177514666,
-            "macd": 0.014171649849565593,
-            "atr": 0.021871640783146913,
-            "volumeRatio": 0.9400795219382891,
-            "turnover": 242.57999999999998
-          },
-          {
-            "symbol": "EGLDUSDT",
-            "validation": {
-              "ok": true
-            },
-            "dataStatus": "OK",
-            "score": 58,
-            "grade": "NÖTR",
-            "features": {
-              "price": 2.573,
-              "ema20": 2.3265862174135434,
-              "ema50": 2.4301135268468914,
-              "ema200": 3.315989889622489,
-              "ema20FiveDaysAgo": 2.2582225198285157,
-              "rsi": 59.2055500012675,
-              "atr": 0.20111506979589458,
-              "macd": 0.07069298934502388,
-              "macdSignal": 0.03950191269813741,
-              "macdHistogram": 0.031191076646886473,
-              "previousHistogram": 0.025529417346442686,
-              "histogramThreeBack": 0.0509186677345946,
-              "volume": 67.91,
-              "averageVolume": 53.93149999999999,
-              "volumeRatio": 1.2591898982969139,
-              "turnover": 174.73243,
-              "fiveDayReturn": 2.265500794912567
-            },
-            "reasons": [
-              "Fiyat EMA20 üzerinde",
-              "EMA20 son 5 günde yükseliyor"
-            ],
-            "risks": [],
-            "scoreBreakdown": {
-              "trend": {
-                "score": 15,
-                "max": 30,
-                "items": [
-                  {
-                    "id": "price_above_ema20",
-                    "label": "Fiyat EMA20 üzerinde",
-                    "points": 8,
-                    "maxPoints": 8,
-                    "passed": true,
-                    "detail": ""
-                  },
-                  {
-                    "id": "ema20_above_ema50",
-                    "label": "EMA20 EMA50 üzerinde",
-                    "points": 0,
-                    "maxPoints": 8,
-                    "passed": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "price_above_ema200",
-                    "label": "Fiyat EMA200 üzerinde",
-                    "points": 0,
-                    "maxPoints": 7,
-                    "passed": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "ema20_rising_5d",
-                    "label": "EMA20 son 5 günde yükseliyor",
-                    "points": 7,
-                    "maxPoints": 7,
-                    "passed": true,
-                    "detail": ""
-                  }
-                ]
-              },
-              "momentum": {
-                "score": 25,
-                "max": 25,
-                "items": [
-                  {
-                    "id": "rsi14",
-                    "label": "RSI14",
-                    "points": 10,
-                    "maxPoints": 10,
-                    "passed": true,
-                    "partial": false,
-                    "detail": "RSI 52–65 aralığında"
-                  },
-                  {
-                    "id": "macd_above_signal",
-                    "label": "MACD sinyal çizgisinin üzerinde",
-                    "points": 8,
-                    "maxPoints": 8,
-                    "passed": true,
-                    "detail": ""
-                  },
-                  {
-                    "id": "macd_histogram_strengthening",
-                    "label": "MACD histogramı pozitif ve güçleniyor",
-                    "points": 7,
-                    "maxPoints": 7,
-                    "passed": true,
-                    "detail": ""
-                  }
-                ]
-              },
-              "volumeLiquidity": {
-                "score": 10,
-                "max": 20,
-                "items": [
-                  {
-                    "id": "volume_ratio",
-                    "label": "Hacim oranı",
-                    "points": 10,
-                    "maxPoints": 10,
-                    "passed": true,
-                    "partial": false,
-                    "detail": "Hacim 20 günlük ortalamanın en az 1,20 katı"
-                  },
-                  {
-                    "id": "turnover",
-                    "label": "Likidite / işlem tutarı",
-                    "points": 0,
-                    "maxPoints": 10,
-                    "passed": false,
-                    "partial": false,
-                    "detail": "Günlük işlem tutarı 25 milyon USDT altında"
-                  }
-                ]
-              },
-              "entryQuality": {
-                "score": 8,
-                "max": 25,
-                "items": [
-                  {
-                    "id": "near_ema20",
-                    "label": "Fiyat EMA20'ye en fazla 1 ATR uzaklıkta",
-                    "points": 0,
-                    "maxPoints": 5,
-                    "passed": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "valid_fibonacci",
-                    "label": "Geçerli Fibonacci A–B–C yapısı",
-                    "points": 5,
-                    "maxPoints": 5,
-                    "passed": true,
-                    "detail": ""
-                  },
-                  {
-                    "id": "fibonacci_confirmation",
-                    "label": "Fibonacci dönüş teyidi",
-                    "points": 0,
-                    "maxPoints": 5,
-                    "passed": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "volume_confirmation",
-                    "label": "Dönüş hacmi güçlü",
-                    "points": 3,
-                    "maxPoints": 3,
-                    "passed": true,
-                    "detail": ""
-                  },
-                  {
-                    "id": "risk_reward",
-                    "label": "TP2 veya TP3 için en az 1:2 risk/getiri",
-                    "points": 0,
-                    "maxPoints": 7,
-                    "passed": false,
-                    "detail": ""
-                  }
-                ]
-              },
-              "penalties": {
-                "score": 0,
-                "items": [
-                  {
-                    "id": "rsi_overbought",
-                    "label": "RSI aşırı yüksek",
-                    "points": 0,
-                    "maxPoints": -10,
-                    "applied": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "extended_above_ema20",
-                    "label": "Fiyat EMA20'den aşırı uzak",
-                    "points": 0,
-                    "maxPoints": -10,
-                    "applied": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "five_day_runup",
-                    "label": "Son 5 günde aşırı yükseliş",
-                    "points": 0,
-                    "maxPoints": -5,
-                    "applied": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "low_volume",
-                    "label": "Hacim çok düşük",
-                    "points": 0,
-                    "maxPoints": -10,
-                    "applied": false,
-                    "detail": ""
-                  },
-                  {
-                    "id": "weakening_macd_histogram",
-                    "label": "MACD histogramı zayıflıyor",
-                    "points": 0,
-                    "maxPoints": -5,
-                    "applied": false,
-                    "detail": ""
-                  }
-                ]
-              },
-              "positiveTotal": 58,
-              "rawTotal": 58,
-              "total": 58,
-              "maximum": 100,
-              "capped": false
-            },
-            "fibonacci": {
-              "valid": true,
-              "status": "ENTRY_ZONE_INVALID",
-              "pointA": {
-                "type": "LOW",
-                "index": 523,
-                "price": 1.577,
+                "price": 72.91,
                 "date": "2026-12-05T23:59:59.000Z"
               },
-              "pointB": {
-                "type": "HIGH",
-                "index": 538,
-                "price": 3.936,
-                "date": "2026-12-20T23:59:59.000Z"
-              },
-              "pointC": {
-                "type": "LOW",
-                "index": 540,
-                "price": 2.279,
-                "date": "2026-12-22T23:59:59.000Z"
-              },
-              "range": 2.36,
-              "retracementRatio": 0.7024,
-              "entryTriggerPrice": 2.34,
-              "entryZoneLow": 2.34,
-              "entryZoneHigh": 1.32,
+              "range": 43.67,
+              "retracementRatio": 0.6774,
+              "entryTriggerPrice": 74.09,
+              "entryZoneLow": 74.09,
+              "entryZoneHigh": 102.04,
               "entryUpperSource": "DESCENDING_DAILY_HIGH_TRENDLINE_PLUS_3_PERCENT",
               "descendingResistance": {
                 "valid": true,
                 "available": true,
-                "source": "B_TO_FIRST_POST_B_LOWER_HIGH",
+                "source": "POST_B_LAST_TWO_LOWER_HIGHS",
                 "reason": null,
                 "anchor1": {
                   "type": "HIGH",
-                  "index": 538,
-                  "price": 3.936,
-                  "date": "2026-12-20T23:59:59.000Z"
+                  "index": 536,
+                  "price": 99.83,
+                  "date": "2026-12-19T23:59:59.000Z"
                 },
                 "anchor2": {
                   "type": "HIGH",
-                  "index": 543,
-                  "price": 2.61,
+                  "index": 542,
+                  "price": 99.45,
                   "date": "2026-12-25T23:59:59.000Z"
                 },
-                "slopePerBar": -0.2652,
-                "lastCompletedCandleTime": "2026-12-30T23:59:59.000Z",
+                "slopePerBar": -0.063333,
+                "lastCompletedCandleTime": "2026-12-31T23:59:59.000Z",
                 "projectedPoint": {
                   "index": 548,
-                  "date": "2026-12-30T23:59:59.000Z",
-                  "price": 1.284
+                  "date": "2026-12-31T23:59:59.000Z",
+                  "price": 99.07
                 },
-                "breakoutPrice": 1.284,
-                "breakoutPriceAtLast": 1.284,
-                "entryUpperRaw": 1.32252,
-                "entryUpperPrice": 1.32
+                "breakoutPrice": 99.07,
+                "breakoutPriceAtLast": 99.07,
+                "entryUpperRaw": 102.0421,
+                "entryUpperPrice": 102.04
               },
-              "stopLoss": 2.23,
-              "tp1": 3.74,
-              "tp2": 4.13,
-              "tp3": 4.64,
+              "stopLoss": 71.45,
+              "tp1": 99.9,
+              "tp2": 107.23,
+              "tp3": 116.58,
               "volumeConfirmation": "STRONG",
-              "invalidReason": "Alçalan tepe trend çizgisi + %3 giriş üst seviyesi, Fibonacci giriş alt seviyesinin üzerinde değil."
+              "invalidReason": "TP1'e ulaşmış eski yapıdan yeni giriş önerilmez.",
+              "confirmationPassed": true,
+              "confirmationCandleTime": "2026-12-06T23:59:59.000Z",
+              "confirmationCandleClose": 85.68,
+              "entryPrice": 94.47,
+              "riskRewardTp1": 0.24,
+              "riskRewardTp2": 0.55,
+              "riskRewardTp3": 0.96
             },
-            "timestamp": "2026-12-31T08:00:44.983Z",
+            "timestamp": "2027-01-01T08:00:41.206Z",
             "precision": {
               "status": "VALIDATED",
               "dataQuality": "PASSED",
@@ -9597,28 +9980,28 @@
               "marketRegime": "UNKNOWN",
               "marketRegimeReason": "XU100 verisi doğrulanamadı.",
               "breadth": null,
-              "relativeStrengthRank": 7,
-              "relativeStrengthPercentile": 0.07865168539325842,
-              "rs20": 0.3064144727766409,
-              "rs60": 0.12061755052698342,
+              "relativeStrengthRank": 18,
+              "relativeStrengthPercentile": 0.1978021978021978,
+              "rs20": 0.018911945912939876,
+              "rs60": 0.06639504392888707,
               "indicators": {
-                "adx": 57.41628996988646,
-                "atrPercent": 7.816364935712965,
-                "volumeZScore": 0.34776869418177175
+                "adx": 27.485579132493985,
+                "atrPercent": 6.071439391638525,
+                "volumeZScore": 0.7009061252161879
               },
               "errors": [],
               "affectsScore": false
             },
             "fallbackPlan": null,
-            "price": 2.573,
-            "ema20": 2.3265862174135434,
-            "ema50": 2.4301135268468914,
-            "ema200": 3.315989889622489,
-            "rsi": 59.2055500012675,
-            "macd": 0.07069298934502388,
-            "atr": 0.20111506979589458,
-            "volumeRatio": 1.2591898982969139,
-            "turnover": 174.73243
+            "price": 94.47,
+            "ema20": 93.58510212103901,
+            "ema50": 99.38166312874834,
+            "ema200": 114.85063815608979,
+            "rsi": 50.33705420249451,
+            "macd": -0.12893863444359965,
+            "atr": 5.735688793280914,
+            "volumeRatio": 1.907820316570691,
+            "turnover": 6675.91149
           }
         ]
       },
